@@ -87,10 +87,10 @@ class PrivateIpLiteralTests(unittest.TestCase):
         ):
             self.assertIn(needle, source)
         for selling_point in (
-            "AirPlay, now supported",
+            "AirPlay 2 and Bluetooth",
             "No cloud account needed",
-            "Music equaliser built in",
-            "Local-first voice control",
+            "24-bit, tuned sound",
+            "Works with Home Assistant",
             "No subscription, ever",
         ):
             self.assertIn(selling_point, source)
